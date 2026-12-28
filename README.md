@@ -1,16 +1,33 @@
-## Hi there 👋
+Hey there! 👋 I'm Sajjala Raj Kiran
+🎓 B.Tech Artificial Intelligence & Data Science Student
+I'm an enthusiastic student exploring the world of technology, programming and artificial intelligence.
 
-<!--
-**sajjalarajkiran-web/sajjalarajkiran-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌱 Currently learning Python Java  C and software development.
+🤖 Interested in Artificial Intelligence and Data Science 
+💻 Exploring Python, Java and Data Structures.
+🚀 Building projects and improving my problem-solving skills.
+🎯 Working towards becoming a skilled software developer.
 
-Here are some ideas to get you started:
+🛠️ Technologies I'm Exploring
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Python
+C
+Java
+HTML & CSS
+Git & GitHub
+Artificial Intelligence
+
+📌 Goals
+
+Build practical real-world projects.
+Strengthen programming fundamentals.
+Explore AI and Data Science.
+Contribute to open-source projects.
+Prepare for internships and placements.
+
+🤝 Connect With Me
+
+GitHub: @sajjalarajkiran-web
+
+
+⭐ Learning every day. Building something better every day.
