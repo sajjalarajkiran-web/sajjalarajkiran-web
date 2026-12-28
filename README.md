@@ -16,6 +16,17 @@ Java
 HTML & CSS
 Git & GitHub
 Artificial Intelligence
+⚡ Tech Stack
+
+📊 My Developer Journey
+🐍 Python – Learning programming fundamentals
+☕ Java – Exploring object-oriented programming
+⚙️ C – Strengthening problem-solving skills
+🤖 AI & Data Science – Exploring intelligent solutions
+
+🌟 My Motto
+Code. Learn. Build. Repeat.
+
 
 📌 Goals
 
